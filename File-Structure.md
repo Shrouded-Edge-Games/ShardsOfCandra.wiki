@@ -14,6 +14,8 @@ In interest of keeping things consistent, below will be a list that consists of 
     * Mannequins
 * Data Structures
     * Player
+    * Map
+    * Other
 * Game Modes
 * Level Prototyping
 * Levels
