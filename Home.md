@@ -1,3 +1,4 @@
 # Welcome to the Shards Of Candra wiki!
 ## Table of Contents
-### *  Folder Hierarchy 
+### Code Directives
+* Folder Hierarchy 
