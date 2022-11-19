@@ -47,7 +47,7 @@ In interest of keeping things consistent, below will be a list that consists of 
 	* Archive
 		* Audio
 		* Graphics
-* Objects
+* GameObjects
 	* Scripting
 		* Data Structures
 		* AI
