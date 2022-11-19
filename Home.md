@@ -1,4 +1,4 @@
 # Welcome to the Shards Of Candra wiki!
 ## Table of Contents
 ### Code Directives
-* Folder Hierarchy 
+* [Folder Structure](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/File-Structure)
