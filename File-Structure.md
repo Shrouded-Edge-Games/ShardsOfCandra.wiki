@@ -29,3 +29,36 @@ In interest of keeping things consistent, below will be a list that consists of 
     * Materials
     * Widgets
     * Menus
+
+
+# Jorge's Better Version
+
+
+* Assets
+	* Audio
+		* SFX
+		* Music
+		* Etc
+	* Graphics
+		* Blender
+		* Niagara
+		* Etc.
+	* Archive
+		* Audio
+		* Graphics
+* Objects
+	* Scripting
+		* Data Structures
+		* AI
+		* Etc.
+	* Actors
+		* Static
+		* Moving
+		* Etc.
+* Scenes
+	* Menus
+	* Levels
+		* Procedural
+		* Campaign
+		* Etc.
+	* Etc.
