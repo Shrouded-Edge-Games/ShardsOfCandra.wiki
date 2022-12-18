@@ -13,4 +13,4 @@
 ### Code Directives
 * [Folder Structure](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/File-Structure)
 ### Class Documentation
-* [Managers]()
+* [Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/Player-Manager-Components)
