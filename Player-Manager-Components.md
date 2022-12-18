@@ -10,8 +10,22 @@ This manager is responsible for non-power character resources. This includes hea
 ## Graphs
 ### Main Event Graph
 #### Event BeginPlay
+Initialize widget for the viewport, store it, the character object, and the controller object.
 #### Event Tick
+Tick event here handle's regeneration rate of included resources.
+#### Event HealOnKeypress_ToRemove
+This event allows testers to heal to full by keypress. It is intended to be removed or disabled.
+#### Event HealPlayer
+#### Event HandleDamage
+#### Event AddRegen
+#### Event RemoveRegen
 ## Functions
+### RegenerateHealth
+### HealToFull
+### RegenerateStamina
+### RegenerateResources
+### InitAllValues
+### UpdateHealthBar
 ## Macros
 ## Variables
 ## Event Dispatchers
