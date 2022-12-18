@@ -1,7 +1,5 @@
 # Welcome to the Shards Of Candra wiki!
 ## Table of Contents
-### Code Directives
-* [Folder Structure](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/File-Structure)
 ### Game Lore
 * [Overview](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/About-The-Game)
 * [Who is the Protagonist?](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/Game-Plot#the-protagonist)
@@ -12,3 +10,7 @@
 ### Game Mechanics
 * [List of Base Mixers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/Game-Mechanics#list-of-base-mixers)
 * [List of Powers from Combinations](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/Game-Mechanics#list-of-powers-from-combinations)
+### Code Directives
+* [Folder Structure](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/wiki/File-Structure)
+### Class Documentation
+* [Managers]()
