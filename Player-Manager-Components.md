@@ -2,9 +2,15 @@
 ## Overview
 This manager is responsible for non-power character resources. This includes health, stamina, and oxygen supply. It is designed to control the view of the UI elements of these resources, as well as modify and store the resource values.
 ## Milestones
+* [Backend Upgrade: Character Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/milestone/8)
 ## Related Data Structures
+* [UI_ResourceValues]()
+* [BP_ThirdPersonCharacter]()
+* [BP_ThirdPersonController]()
 ## Graphs
 ### Main Event Graph
+#### Event BeginPlay
+#### Event Tick
 ## Functions
 ## Macros
 ## Variables
@@ -13,9 +19,15 @@ This manager is responsible for non-power character resources. This includes hea
 ## Overview
 This manager is responsible for all things related to the character's movement. Crouching, Running, Walking, and all things in between. It is currently designed primarily to modify the speed values, as the state machine is a component of the character base asset.
 ## Milestones
+* [Backend Upgrade: Character Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/milestone/8)
 ## Related Data Structures
+* [Player Movement]()
+* [BP_ThirdPersonCharacter]()
+* [BP_ThirdPersonController]()
 ## Graphs
 ### Main Event Graph
+#### Event BeginPlay
+#### Event Tick
 ## Functions
 ## Macros
 ## Variables
@@ -24,9 +36,15 @@ This manager is responsible for all things related to the character's movement. 
 ## Overview
 This manager is responsible for Power resources and functionality. It controls the display of UI elements regarding powers. The storage and actuation of powers will be managed by this asset. Power data structures should have all functionality handled by this manager. These data structures hold the actual information regarding the power itself, rather than the manager itself.
 ## Milestones
+* [Backend Upgrade: Character Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/milestone/8)
 ## Related Data Structures
+* [UI_Powers]()
+* [BP_ThirdPersonCharacter]()
+* [BP_ThirdPersonController]()
 ## Graphs
 ### Main Event Graph
+#### Event BeginPlay
+#### Event Tick
 ## Functions
 ## Macros
 ## Variables
@@ -35,9 +53,15 @@ This manager is responsible for Power resources and functionality. It controls t
 ## Overview
 This manager controls the display, storage, and updating of quests and their data structures. This manager will receive the requests for quest creation, updates, and handle completion events. The display will show all tracked objectives in the preliminary display element, and update them in real time. The data structure should handle signaling its own completion (currently completion is checked for by the manager, this does not leverage the event dispatcher functionality), store its own objective values such as required number of items, and be able to update them internally.
 ## Milestones
+* [Backend Upgrade: Character Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/milestone/8)
 ## Related Data Structures
+* [UI_Objectives]()
+* [BP_ThirdPersonCharacter]()
+* [BP_ThirdPersonController]()
 ## Graphs
 ### Main Event Graph
+#### Event BeginPlay
+#### Event Tick
 ## Functions
 ## Macros
 ## Variables
@@ -46,9 +70,15 @@ This manager controls the display, storage, and updating of quests and their dat
 ## Overview
 This manager is intended to control status effects on the character. This includes interacting with the status effect data structure, make calls to implement the status effect functionality such as damage over time and slows, etc. 
 ## Milestones
+* [Backend Upgrade: Character Managers](https://github.com/Shrouded-Edge-Games/ShardsOfCandra/milestone/8)
 ## Related Data Structures
+* [UI_StatusBar]()
+* [BP_ThirdPersonCharacter]()
+* [BP_ThirdPersonController]()
 ## Graphs
 ### Main Event Graph
+#### Event BeginPlay
+#### Event Tick
 ## Functions
 ## Macros
 ## Variables
