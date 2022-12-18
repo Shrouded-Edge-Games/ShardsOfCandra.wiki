@@ -42,6 +42,7 @@ This manager is responsible for all things related to the character's movement. 
 ### Main Event Graph
 #### Event BeginPlay
 #### Event Tick
+
 ## Functions
 ## Macros
 ## Variables
