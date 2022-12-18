@@ -1,6 +1,8 @@
 # Character Resource Manager
 ## Overview
+This manager is responsible for non-power character resources. This includes health, stamina, and oxygen supply. It is designed to control the view of the UI elements of these resources, as well as modify and store the resource values.
 ## Milestones
+## Related Data Structures
 ## Graphs
 ### Main Event Graph
 ## Functions
@@ -9,7 +11,9 @@
 ## Event Dispatchers
 # Movement Manager
 ## Overview
+This manager is responsible for all things related to the character's movement. Crouching, Running, Walking, and all things in between. It is currently designed primarily to modify the speed values, as the state machine is a component of the character base asset.
 ## Milestones
+## Related Data Structures
 ## Graphs
 ### Main Event Graph
 ## Functions
@@ -18,7 +22,9 @@
 ## Event Dispatchers
 # Power Manager
 ## Overview
+This manager is responsible for Power resources and functionality. It controls the display of UI elements regarding powers. The storage and actuation of powers will be managed by this asset. Power data structures should have all functionality handled by this manager. These data structures hold the actual information regarding the power itself, rather than the manager itself.
 ## Milestones
+## Related Data Structures
 ## Graphs
 ### Main Event Graph
 ## Functions
@@ -27,7 +33,9 @@
 ## Event Dispatchers
 # Quest Manager
 ## Overview
+This manager controls the display, storage, and updating of quests and their data structures. This manager will receive the requests for quest creation, updates, and handle completion events. The display will show all tracked objectives in the preliminary display element, and update them in real time. The data structure should handle signaling its own completion (currently completion is checked for by the manager, this does not leverage the event dispatcher functionality), store its own objective values such as required number of items, and be able to update them internally.
 ## Milestones
+## Related Data Structures
 ## Graphs
 ### Main Event Graph
 ## Functions
@@ -36,7 +44,9 @@
 ## Event Dispatchers
 # Status Manager
 ## Overview
+This manager is intended to control status effects on the character. This includes interacting with the status effect data structure, make calls to implement the status effect functionality such as damage over time and slows, etc. 
 ## Milestones
+## Related Data Structures
 ## Graphs
 ### Main Event Graph
 ## Functions
