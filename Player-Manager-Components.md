@@ -77,11 +77,26 @@ This manager is responsible for all things related to the character's movement. 
 ## Graphs
 ### Main Event Graph
 #### Event BeginPlay
+Initialize references for data structures such as the character and controller.
 #### Event Tick
-
+Recalculate speed with the most recent variable values
+#### InputAction Sprint
+Add or remove sprint speed value to the existing movespeed variables
+#### InputAction Crouch
+Actuate crouch state and move camera (this is primarily handled by Unreal Engine)
 ## Functions
 ## Macros
 ## Variables
+### My Player
+Reference to player character for cleaner references
+### Base Speed
+Player Base Speed value. This should remain constant until we add permanent speed increases
+### Speed Multiplier
+Multiplier after all flat values have been added together
+### Sprint Increase
+A flat value for sprinting that is added to the flat additions variable
+### Flat Additions
+Receptacle for all flat values to be added to the base speed.
 ## Event Dispatchers
 # Power Manager
 ## Overview
@@ -95,10 +110,32 @@ This manager is responsible for Power resources and functionality. It controls t
 ## Graphs
 ### Main Event Graph
 #### Event BeginPlay
+Initialize references to player and controller. Create UI Widget and store the reference to it for UI updates
 #### Event Tick
+Calculate and apply element regen, if any.
+#### InputAction Prime Powers
+This button current provides the time dilation effect, but will be used to select powers in the future.
 ## Functions
+### Initialize Powers
+Set initial power values and create the initial array of powers for player
+### Create Power
+Creates a power from the given parameters (this creates everything _except_ the actual functionality of the power)
+### Update Power
+Update the fuel values of a given power by ID
 ## Macros
 ## Variables
+### Can Use Powers
+Allows or denies players access to their powers based on this boolean
+### Current Power Values
+Dictionary based on power ID that holds Power data structures with fuel values.
+### My Player
+Reference to player object
+### My Controller
+Reference to controller object
+### Power Widget
+UI element that displays power values and status
+### ID to Widget Relation
+Table that relates a power ID to a current location on the power widget
 ## Event Dispatchers
 # Quest Manager
 ## Overview
