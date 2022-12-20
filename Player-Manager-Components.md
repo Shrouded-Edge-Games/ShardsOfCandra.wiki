@@ -38,6 +38,32 @@ Set the initial maximum and current to all values managed by the manager
 Update the UI element for the health bar
 ## Macros
 ## Variables
+### Current Health
+Holds current health value, should be synced at all times with UI
+### Current Stamina
+Holds current Stamina value, should be synced at all times with UI
+### Max Health
+Holds maximum health, effects value clamping in other areas of the code as well as the proportion shown on the UI
+### Max Stamina
+Holds maximum stamina, effects value clamping in other areas of the code as well as the proportion shown on the UI
+### My Character
+Reference the the character object for easier referencing
+### My Controller
+Reference the the controller object for easier referencing
+### Is Regenerating Health
+Controls whether or not the player can regenerate health or heal
+### HP Regen
+Passive HP regeneration per tick
+### Stamina Regen
+Passive Stamina regeneration per tick
+### Is Regenerating Stamina
+Controls whether or not the player can regenerate stamina
+### UI Resource Values
+Reference to the viewport widget containing the resource UI elements
+### Is Dead
+Is the character dead.
+### Max HP Regen
+Clamped value for regen to prevent stacking beyond intended amounts
 ## Event Dispatchers
 # Movement Manager
 ## Overview
