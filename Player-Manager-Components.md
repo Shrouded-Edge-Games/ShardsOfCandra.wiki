@@ -16,16 +16,26 @@ Tick event here handle's regeneration rate of included resources.
 #### Event HealOnKeypress_ToRemove
 This event allows testers to heal to full by keypress. It is intended to be removed or disabled.
 #### Event HealPlayer
+This event will heal a player by an amount equal to or less than the parameter passed. The value is clamped to max health to prevent overhealing
 #### Event HandleDamage
+As the asset component does not have access to the actor handledamage event, this event is called by the character so as to offset that functionality to the relevant component. This event will provide all damage calculations and apply them to character health.
 #### Event AddRegen
+This event provides two functions currently -  add the passed parameter to current regen amount and set whether the character is currently able to regenerate
 #### Event RemoveRegen
+This event provides two functions currently -  remove the passed parameter to current regen amount and set whether the character is currently able to regenerate
 ## Functions
 ### RegenerateHealth
+Function call for the manager to process HP regeneration per tick
 ### HealToFull
+A QOL function to reset player health, will probably remove
 ### RegenerateStamina
+Function call for the manager to process stamina regeneration per tick
 ### RegenerateResources
+Function call for the manager to process other regeneration per tick
 ### InitAllValues
+Set the initial maximum and current to all values managed by the manager
 ### UpdateHealthBar
+Update the UI element for the health bar
 ## Macros
 ## Variables
 ## Event Dispatchers
